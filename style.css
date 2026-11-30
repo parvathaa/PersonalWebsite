@@ -269,3 +269,59 @@ footer{
   flex-wrap: wrap;
   gap: 10px;
 }
+
+/* ---- Weekly Payload newsletter ---- */
+.wp-newsletter{ margin: 34px 0 30px; }
+
+.wp-prompt{
+  color: var(--cyan);
+  font-size: 13.5px;
+  margin-bottom: 10px;
+}
+.wp-prompt .wp-cmd{ color: var(--text); }
+
+.wp-box{
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-left: 2px solid var(--purple);
+  border-radius: 8px;
+  padding: 20px 22px;
+  transition: border-color .15s ease;
+}
+.wp-box:hover{ border-color: var(--purple); }
+
+.wp-title{
+  font-size: 16px;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+.wp-tagline{
+  color: var(--purple-bright);
+  font-size: 14px;
+  margin: 0 0 10px;
+}
+.wp-desc{
+  color: var(--muted);
+  font-size: 14px;
+  margin: 0 0 18px;
+}
+.wp-desc strong{ color: var(--text); font-weight: 600; }
+
+.wp-actions{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  align-items: center;
+}
+.wp-btn{
+  display: inline-block;
+  background: var(--purple);
+  color: var(--bg);
+  border-bottom: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+.wp-btn:hover{ background: var(--cyan); color: var(--bg); }
+.wp-link{ font-size: 13.5px; }
