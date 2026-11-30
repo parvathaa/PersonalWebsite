@@ -16,7 +16,7 @@
       <a href="projects.html">projects</a>
       <a href="sites.html">sites</a>
       <a href="blog.html">blog</a>
-      <a href="https://newsletter.p4rvatha.com">newsletter</a>   <!-- new line -->
+      <a href="https://newsletter.p4rvatha.com">newsletter</a>
       <a href="contact.html">contact</a>
     </div>
   </nav>
@@ -32,23 +32,31 @@
         <div class="boot" id="boot"></div>
 
         <div id="content" style="opacity:0; transition: opacity .4s ease;">
-          <h1>Parvatha</h1>
-          <div class="role">SOC Analyst | Penetration Tester</div>
+          <h1 class="name-solo">Parvatha</h1>
 
           <section class="prose-block">
-            <p>Hi! I'm Parvatha, just another girl whose curiosity led her to cybersecurity. I moved into security from an ECE background about two years ago and haven't looked back since. CTFs, digital forensics, and more recently reverse engineering are what I spend most of my free time on. Right now I'm wrapping up my masters in Cybersecurity from Uni of Manchester.</p>
-            <p>I've been building SOC homelabs and various python tools, some of which are documented on my <a href="https://github.com/parvathaa" target="_blank" rel="noopener">Github</a>. Longer-term I'm aiming toward malware analysis and vulnerability research, and I'm working through HTB CPTS next.</p>
-            <p>I spend most of my time building things, breaking things, falling into rabbit holes in the name of fixing them, reading random blogs, and learning about things that have absolutely nothing to do with whatever I was learning the week before. Anyways, I'm currently open to SOC analyst roles — so please <a href="https://p4rvatha.com/contact">get in touch</a> if you're hiring or just wanna chat security!</p>
+            <p>Hi! I'm Parvatha. I moved into security from an ECE background about two years ago and haven't looked back since. CTFs, digital forensics, and more recently reverse engineering are what I spend most of my free time on. I've been building SOC homelabs and various python tools, some of which are documented on my <a href="https://github.com/parvathaa" target="_blank" rel="noopener">Github</a>. Longer-term I'm aiming toward malware analysis and vulnerability research, and I'm working through HTB CPTS next.</p>
+            <p>I spend most of my time building things, breaking things, falling into rabbit holes in the name of fixing them, reading random blogs, and learning about things that have absolutely nothing to do with whatever I was learning the week before. I'm currently open to SOC analyst roles, so please <a href="https://p4rvatha.com/contact">get in touch</a> if you're hiring or just wanna chat security!</p>
             <p>I also make cybersecurity content on Instagram (<a href="https://www.instagram.com/0xpvee/" target="_blank" rel="noopener">@0xpvee</a>, 28k+ followers), which I started as a way of building my ability to explain my work.</p>
           </section>
 
-          <section class="wp-newsletter">…</section>
+          <section class="wp-newsletter" id="newsletter">
+            <p class="wp-prompt">guest@parvatha:~$ <span class="wp-cmd">cat weekly_payload.txt</span></p>
+            <div class="wp-box">
+              <h2 class="wp-title">📬 Weekly Payload</h2>
+              <p class="wp-tagline">Who got hacked this week, and how you can defend against it.</p>
+              <p class="wp-desc">Every Saturday: the biggest cyber stories explained in 5 minutes, with a <strong>Defender's take</strong> on each one, plus tools, tips and resources I've found along the way.</p>
+              <div class="wp-actions">
+                <a class="wp-btn" href="https://weeklypayload.beehiiv.com/subscribe" target="_blank" rel="noopener">./subscribe</a>
+                <a class="wp-link" href="https://weeklypayload.beehiiv.com/archive" target="_blank" rel="noopener">ls ~/archive →</a>
+              </div>
+            </div>
+          </section>
 
           <div class="links">
             <a href="https://github.com/parvathaa" target="_blank" rel="noopener">github</a>
             <a href="https://x.com/0xpvee" target="_blank" rel="noopener">x</a>
             <a href="https://www.instagram.com/0xpvee/" target="_blank" rel="noopener">instagram</a>
-            <a href="https://substack.com/@0xpvee" target="_blank" rel="noopener">substack</a>
           </div>
         </div>
 
@@ -65,7 +73,7 @@
 (function(){
   var lines = [
     { type: "in",  text: "whoami" },
-    { type: "out", text: "parvatha — SOC Analyst | Penetration Tester" }
+    { type: "out", text: "parvatha — security analyst/pentester" }
   ];
   var boot = document.getElementById('boot');
   var content = document.getElementById('content');
