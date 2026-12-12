@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>payload #2: microsoft's monster patch tuesday · Parvatha</title>
+<meta name="description" content="weekly payload issue #2: microsoft's monster patch tuesday, police take down Chaos ransomware, and the crypto exchange that won't stop rebranding.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="termnav">
+    <span class="prompt">guest@parvatha:~$</span>
+    <div class="cmds">
+      <a href="index.html">home</a>
+      <a href="projects.html">projects</a>
+      <a href="sites.html">sites</a>
+      <a href="blog.html" class="active">blog</a>
+      <a href="contact.html">contact</a>
+    </div>
+  </nav>
+
+  <div class="wrap">
+    <div class="term-frame">
+      <div class="term-titlebar">
+        <div class="term-dots"><span></span><span></span><span></span></div>
+        <div class="fname">guest@parvatha: ~/blog/weekly-payload-2.txt</div>
+      </div>
+      <div class="term-body">
+
+        <div style="margin-bottom:18px;"><a href="blog.html">← back to blog</a></div>
+
+        <h1>payload #2: microsoft's monster patch tuesday</h1>
+        <div class="post-meta">weekly payload · issue #2 · 12 december 2026</div>
+
+        <div class="post">
+          <p>hey! parvatha here👾 welcome back to weekly payload! this week had a theme i didn't plan: criminals don't disappear, they just rebrand. plus microsoft had a very, very busy tuesday. let's get into it.</p>
+
+          <h2>this week in cyber ~</h2>
+
+          <p><strong>microsoft's monster patch tuesday (and a bug exploited within hours)</strong> on tuesday microsoft fixed more than 1,300 security bugs, one of its biggest patch tuesdays ever. the scariest one is nicknamed "NemesIIS", a 9.8 severity flaw in IIS, the web server software that runs on a lot of windows servers. it lets attackers take over a server without even logging in, and within hours of it going public, attackers were already using it. by wednesday, over 500 servers had been hit, with attackers installing cryptominers and stealing passwords. fun fact: researchers found the bug with help from AI. and that's not all. microsoft also warned about an Exchange zero-day that still has no fix. attackers send an email with hidden code, and when the victim opens it in Outlook on the web, the attacker can read and send emails as them. <a href="https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/" target="_blank" rel="noopener">read more</a></p>
+          <p>[*] defender's take: patch IIS now, but patching isn't enough if you were already hit. attackers are stealing ASP.NET machine keys to keep their access, so rotate those keys if you think you were compromised. for Exchange, keep microsoft's temporary mitigation switched on, and if you're still running Exchange 2016 or 2019, it's time to move: they won't get a fix.</p>
+
+          <p><strong>police take down the Chaos ransomware gang</strong> some good news for once! in an operation led by germany with help from the US, france, poland, ukraine and europol, police seized the Chaos ransomware gang's leak sites, and four suspected members were arrested in ukraine. investigators think the gang hit more than 670 victims worldwide and caused around $370 million in damage. the interesting part is that Chaos isn't new at all. it's the same group that used to call itself Royal, then BlackSuit, then Chaos. every time they got too much attention, they just changed their name. <a href="https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/" target="_blank" rel="noopener">read more</a></p>
+          <p>[*] defender's take: track what attackers do, not what they call themselves. a new ransomware name usually means the same people with the same playbook, so detections built on behaviour, like alerting when backups or shadow copies get deleted (MITRE ATT&amp;CK T1490), keep working through every rebrand.</p>
+
+          <p><strong>the crypto exchange that keeps changing its name</strong> Cryptomus is a cryptocurrency exchange popular with cybercriminals. it has processed over $7 billion in transactions, and the UK sanctioned it in october for moving money that benefits russian banks. its answer? another rebrand, this time to "Enigmoss", which makes it the fifth name it has used. but this time they've gone a step further: they've built their system like a botnet. if one of their websites gets seized or blocked, the shops using it automatically switch to a new domain and a new brand name, so customers barely notice. <a href="https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/" target="_blank" rel="noopener">read more</a></p>
+          <p>[*] defender's take: blocking a domain doesn't take down the operation behind it. good threat intel follows the operators (shared servers, code and domain registrations), not just today's website.</p>
+
+          <p><strong>nightmare eclipse reportedly dead (not yet confirmed)</strong> Abdelhamid Naceri, the former Microsoft security researcher known as Nightmare Eclipse, has reportedly passed away. after leaving microsoft, he spent 2026 single-handedly releasing windows zero-day exploits, one after another, in a very public and very angry feud with the company, most recently just a few weeks ago. in a year where AI is finding bugs at a crazy scale, his work felt refreshingly old-school: from everything i saw, it was just him, a disassembler and a lot of patience. as an RE enthusiast myself, i'll be honest, his drops were really fun to dig into. the news comes from posts on X this week, and there's no official confirmation yet, so i'll update you if more comes out. whatever you think of how he did it, he was one of the most talked-about researchers of the year. <a href="https://x.com/IntCyberDigest/status/2131127001104720168" target="_blank" rel="noopener">read more</a></p>
+
+          <h2>side channel ~</h2>
+
+          <p><strong>OpenAI dropped GPT-6.3 Astra.</strong> OpenAI released its newest flagship model on friday, and it's already in ChatGPT and Codex for paid plans. the big new things: it can understand audio and video directly, and there's a new "persistent mode" where it can keep working on one task for more than a day. paid plans also get three times the usage they had with the last version. <a href="https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/" target="_blank" rel="noopener">read more</a></p>
+
+          <p><strong>a guide worth your time if you use AI agents.</strong> with models that can now work on a task for a whole day, how you set them up matters more than which model you pick. <a href="https://x.com/Rel1vs337/status/2131402716123406647" target="_blank" rel="noopener">this guide by @Rel1vs337</a> breaks it down into three parts: the setup the agent works in, the loop where it learns from each attempt, and a plan for where to go when something fails. my favourite takeaway: define "done" as something you can actually check, because otherwise the agent will happily tell you it fixed the bug while the file is still broken.</p>
+
+          <h2>on my mind</h2>
+
+          <p>this week, AI helped find a 9.8 bug in IIS, and the same week, one of the most prolific exploit developers of the year seemed to do it all by hand. it made me think about something i've been thinking about a lot: is it still worth learning reverse engineering the hard way? for me, the answer is yes, and here's why.</p>
+          <p>AI is amazing at finding bugs, but someone still has to understand them. when a new exploit drops, the people who can open it up, figure out exactly what it does and write a detection for it are the ones who learned to read code at the lowest level. AI can point you at a problem, but it can't give you that understanding for free.</p>
+          <p>it also changes how you think. spending hours in a disassembler teaches you patience and how systems really work under the hood, and honestly, it's the most fun i have in cyber. that's a big part of why i want to go into malware analysis one day.</p>
+          <p>it's also why i've been thinking about pivoting my content more towards RE, since that's where my interest really lies. expect more breakdowns of how exploits and malware actually work under the hood, both here and on my instagram. if that's something you'd want to see, let me know!</p>
+          <p>so if you're learning RE right now and wondering if AI just made it pointless: it didn't. use AI to go faster, but learn the fundamentals anyway. the people who understand what's underneath will always be the ones everyone calls when something breaks.</p>
+
+          <p>👥 got a tool, a resource, a job opening or a story i missed? message me on <a href="https://instagram.com/0xpvee" target="_blank" rel="noopener">instagram</a> or through the <a href="contact.html">contact</a> page, and it might end up right here!</p>
+
+          <p>have a nice week,<br>-pvee</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <span>📍 Manchester, UK</span>
+    <span><a href="blog.html">← back to blog</a></span>
+  </footer>
+
+</body>
+</html>
